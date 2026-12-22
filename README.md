@@ -33,7 +33,7 @@ You wind it, you shoot, and you wait. When the roll is done it goes to an online
 
 ## Why this exists
 
-Watch the video [HERE](https://www.instagram.com/reel/Df2PxYsBkcc/?id=4032479880817297180_72046712733&is_sponsored=false&is_ineligible_for_clips_chaining=false) (500k+ views, 33k+ likes, 6k+ comments)
+Watch the video [HERE](https://www.instagram.com/reel/Df2PxYsBkcc/?id=4032479880817297180_72046712733&is_sponsored=false&is_ineligible_for_clips_chaining=false) (650k+ views, 43k+ likes, 8k+ comments)
 
 <table>
   <tr>
